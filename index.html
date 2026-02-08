@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">Port<span>folio</span>.</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Project</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="home">
+  <div class="content">
+    <h3><span class="hello">Hello, It's Me</span></h3>
+
+    <h1>Pallavi Thakur</h1>
+    <h2>And I'm a <span>Frontend Developer</span></h2>
+
+  <p>
+  I turn ideas into interactive and visually appealing web experiences.
+  Focused on clean design, smooth animations, and responsive layouts.
+</p>
+       <button class="Resume">
+            <a href="https://pt1847940-max.github.io/Resume/">Download CV</a>
+        </button>
+
+  </div>
+
+  <div class="image">
+    <div class="glow-circle">
+      <img src="./snapchat.jpg" alt="profile">
+    </div>
+  </div>
+</section>
+<section class="about" id="about">
+  <div class="about-container">
+
+    <!-- Left Image -->
+    <div class="about-image">
+      <img src="./img2.jpeg" alt="About Image">
+    </div>
+
+    <!-- Right Content -->
+    <div class="about-content">
+      <h2>About <span>Me</span></h2>
+      <h3>Frontend Developer</h3>
+
+      <p>
+        I am a Frontend Developer who enjoys building modern, clean,
+        and responsive websites. I use <span class="highlight">HTML</span>,
+        <span class="highlight">CSS</span>,
+        <span class="highlight">JavaScript</span>
+        to create user-friendly and visually appealing interfaces.
+        I believe that good design is about delivering a smooth
+        and intuitive user experience.
+        </p>
+
+        <p>
+           Focused on writing clean code and creating
+           interfaces that feel smooth and intuitive.
+        </p>
+      <div class="about-info">
+  <span>🎯 Frontend Developer</span>
+  <span>📍 India</span>
+</div>
+
+      <button>Read More</button>
+    </div>
+  </div>
+</section>
+
+  <!-- PROJECT SECTION  -->
+<section class="projects" id="projects">
+  <h2 class="projects-title">My <span>Project</span></h2>
+  
+  
+  <div class="projects-container">
+
+    <!-- Project Box 1 -->
+    <div class="project-card">
+      <img src="./netflix.jpg" alt="Netflix Clone">
+      <h3>Netflix Clone</h3>
+      <p>
+        A responsive Netflix clone UI with modern layout
+        and movie sections.
+      </p>
+      <a href="#" class="btn">Live Demo</a>
+    </div>
+
+    <!-- Project Box 2 -->
+    <div class="project-card">
+      <img src="./zomato.png" alt="Zomato Landing Page">
+      <h3>Zomato Landing Page</h3>
+      <p>
+        Clean Zomato inspired landing page with
+        modern UI and search.
+      </p>
+      <a href="#" class="btn">Live Demo</a>
+    </div>
+
+    <!-- Project Box 3 -->
+     <div class="project-card">
+      <img src="./responsive.jpg" alt="Responsive Website">
+     <h3>Responsive Website</h3>
+<p>
+  Modern and simple responsive website with
+  full-screen hero section and clean UI design.
+</p>
+
+<a href="#" class="btn">Live Demo</a>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SKILL SECTION  -->
+
+<section class="skills-section" id="skills">
+
+  <h2 class="section-title">My <span>Skills</span></h2>
+
+  <div class="skills-container">
+
+    <!-- LEFT : Technical Skills -->
+    <div class="technical-skills">
+      <h3>Technical Skills</h3>
+
+      <div class="skill-bar">
+        <p>🌐  HTML</p>
+        <div class="bar"><span style="width:90%"></span></div>
+      </div>
+
+      <div class="skill-bar">
+        <p>🎨  CSS</p>
+        <div class="bar"><span style="width:85%"></span></div>
+      </div>
+
+      <div class="skill-bar">
+        <p>📜  JavaScript</p>
+        <div class="bar"><span style="width:75%"></span></div>
+      </div>
+
+      <div class="skill-bar">
+        <p>⚛️   React</p>
+        <div class="bar"><span style="width:70%"></span></div>
+      </div>
+
+      <div class="skill-bar">
+        <p>🟢   Node.js</p>
+        <div class="bar"><span style="width:65%"></span></div>
+      </div>
+    </div>
+
+    <!-- RIGHT : Professional Skills -->
+    <div class="professional-skills">
+      <h3>Professional Skills</h3>
+
+      <div class="circle-container">
+        <div class="circle" style="--percent:90">
+          <span>90%</span>
+          <p>Creativity</p>
+        </div>
+
+        <div class="circle" style="--percent:85">
+          <span>85%</span>
+          <p>Communication</p>
+        </div>
+
+        <div class="circle" style="--percent:75">
+          <span>75%</span>
+          <p>Problem Solving</p>
+        </div>
+
+        <div class="circle" style="--percent:80">
+          <span>80%</span>
+          <p>Team Work</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- <-- CONTACT SECTION --> 
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact <span>Me</span></h2>
+
+  <div class="contact-single-box">
+    <h3>Let’s Work Together</h3>
+    <form>
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="tel" name="tel" placeholder="Your Mobile Number" required>
+      <textarea name="message" placeholder="Your Message" rows="5"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+</body>
+</html>
